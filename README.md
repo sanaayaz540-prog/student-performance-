@@ -1,4 +1,4 @@
-# Student Performance Dashboard
+# Student Performance 
 
 The Student Performance Dashboard is a web-based application developed using Python and Streamlit.
 
